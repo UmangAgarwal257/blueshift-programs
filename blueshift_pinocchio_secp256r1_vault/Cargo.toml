@@ -1,0 +1,12 @@
+[package]
+name = "blueshift_pinocchio-secp256r1-vault"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pinocchio = "0.8.4"
+pinocchio-secp256r1-instruction = "0.1.1"
+pinocchio-system = "0.2.3"
+
+[lib]
+crate-type = ["lib", "cdylib"]
